@@ -43,3 +43,8 @@ def change_over(history, years):
     if earlier.empty:
         return None
     return (latest["price"] / earlier.iloc[0]["price"] - 1) * 100
+
+
+def latest_month():
+    month = run_query("SELECT MAX(month) AS month FROM prices")["month"].iloc[0]
+    return pd.to_datetime(month, format="%Y-%m")
