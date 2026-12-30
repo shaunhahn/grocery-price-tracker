@@ -2,6 +2,8 @@
 
 A dashboard that shows how Canadian grocery prices have changed and forecasts the next six months.
 
+Live demo: https://grocery-price-tracker-canada.streamlit.app
+
 It covers 110 products across Canada, the provinces and two territorial capitals, from January 2017 to October 2026.
 
 Built with Python, pandas, SQLite, statsmodels, Plotly and Streamlit.
@@ -29,4 +31,6 @@ Statistics Canada, [Table 18-10-0245-01](https://www150.statcan.gc.ca/t1/tbl1/en
 
 ## Screenshots
 
-Screenshots will be added here.
+![Price history and forecast](screenshots/chart.png)
+
+![Forecast accuracy](screenshots/forecast.png)
